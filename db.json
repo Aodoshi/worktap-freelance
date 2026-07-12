@@ -1,0 +1,65 @@
+{
+  "todos": [
+    {
+      "userId": 1,
+      "id": "1",
+      "title": "Сделать разминку и 40 отжиманий",
+      "completed": true
+    },
+    {
+      "userId": 1,
+      "id": "2",
+      "title": "Добить мутации в TanStack Query",
+      "completed": false
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "viYxlaOATdE"
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "00SW2dRdmJo"
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "cB8POZif91o"
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "4t1X-oScx5c"
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "5RS5R3TIRk0"
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "qYXMPTFvn94"
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "-tbJvb6RJI0"
+    },
+    {
+      "title": "New Todo",
+      "userId": 1,
+      "completed": true,
+      "id": "I0D_PWjdgBY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
